@@ -63,13 +63,31 @@ Now comeback to "Core package detais" tab
 
 ![In develop files tab](https://lh6.googleusercontent.com/-G7wx6uV8im4/VUTfg3wZdWI/AAAAAAAAAXE/489dBvCEn5I/w979-h421-no/in_develop_files_tab.png)
 
+Now going to Components >> Localise >> Translations you can found 2 tabs: one called "Released" and other called "In develop changes report".
 
+If you are hurry for finish the translation of the last Joomla released is suggested choose the "Released" tab.
 
-Create your xx-XX language pack
-This run going to Package edition and as extra configuring your xx-XX language pack, from the new tab
-'Develop details' asign 'Allow dev' to 'Yes' and save to get the files in dev from the default selection (and next times edit and save to search updates at Github).
+If you are hurry for start the translation of the last changes in develop is suggested chose by the "In develop changes report" tab.
 
-Now going to Translations you also can found a new tab called 'In dev report' where you can take a look in fast mode about new strings or text changes in develop, if present.
+Starting by the "Released" tab you can found the same info and list of files to translate than in main develop and added by "all features" as new:
+
+* The special strings cases amount for released language files.
+
+* If the language file have develop.
+
+* The amount of new strings and text changes in develop by language file when present, and how many of them have been revised.
+
+![Released tab](https://lh5.googleusercontent.com/-kU3G9g2tBKM/VUTsTTQx1dI/AAAAAAAAAYE/WUU57iwV4V0/w979-h417-no/released_tab.png)
+
+Starting by the "In develop changes report" tab:
+
+* You only can found the info related with develop changes for the filtered files and for all your packages with "Allow Develop" configured as "Yes".
+
+* If the language file have develop.
+
+* Note that if you wanna know all the changes at same time for all the client files is good to set the filter for "Number of items by page" to "All" (default is 20), for each client.
+
+Translations you also can found a new tab called 'In dev report' where you can take a look in fast mode about new strings or text changes in develop, if present.
 
 From the normal Translations view now you can to see for each file in translation if "Have dev", the "Extras in dev" and the "Text changes" amount, if present.
 
