@@ -29,4 +29,6 @@ One is by check box close to each string when the file to translate is edited (a
 
 The other one, that i have added and is used within "All features" pack where all this one is configured from the Com_clocalise "Options" tab.
 
-![configure](https://lh3.googleusercontent.com/-HH2Zv1pr8Sk/VUSnuPaxiSI/AAAAAAAAANE/WSlUVazNfCY/w831-h467-no/configuring_special_cases.png)
+![configure](https://lh5.googleusercontent.com/--6p1At8dtqk/VUStnSgn4WI/AAAAAAAAAP0/HMOOWGw-h94/w979-h411-no/configuring_special_cases.png)
+
+![View](https://lh5.googleusercontent.com/bc22rdkOvc_DxBgw1UgPRrIoVcUcSTIRw3QuthR9kuQ=w978-h363-no)
