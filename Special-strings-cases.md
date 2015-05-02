@@ -16,8 +16,17 @@ It is when the text, translatable or not, should be protected against edition. N
 So, by default the text should be protected against users edition.
 
 ### Keys to keep in target
-It is when the our translation have required more strings than in reference language: translating samples to installs from installation language files, extra plural cases, customized CAPTCHA text, and similar cases that are called "Keys to keep as extra".
+It is when the our translation have required more strings than in reference language: translating samples title to install from installation language files, extra plural cases, customized CAPTCHA text, and similar cases that are called "Keys to keep as extra".
 
-Note that these are different from those that no longer exist between reference languages also called "Keys to delete"
+Note that these types are different from those that no longer exist between reference languages, also called "Keys to delete"
 
-So, the keys not present in reference language that are required as extra in our translation.
+So, it is that keys not present in reference language that are required as extra in our translation.
+
+## How to configure it?
+I have started 2 variants than can help handling this type of special cases.
+
+One is by check box close to each string when the file to translate is edited (allow check boxes for untranslatable string, protected strings and keys to keep in target).
+
+The other one, that i have added and is used within "All features" pack where all this one is configured from the Com_clocalise "Options" tab.
+
+![configure](https://lh3.googleusercontent.com/-HH2Zv1pr8Sk/VUSnuPaxiSI/AAAAAAAAANE/WSlUVazNfCY/w831-h467-no/configuring_special_cases.png)
