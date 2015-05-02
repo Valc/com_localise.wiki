@@ -83,17 +83,23 @@ Starting by the "In develop changes report" tab:
 
 * You only can found the info related with develop changes for the filtered files and for all your packages with "Allow Develop" configured as "Yes".
 
-* If the language file have develop.
+* A "Revise it" linking to to keys in develop edition of that file directly (Have required edition rights).
 
 * Note that if you wanna know all the changes at same time for all the client files is good to set the filter for "Number of items by page" to "All" (default is 20), for each client.
 
-Translations you also can found a new tab called 'In dev report' where you can take a look in fast mode about new strings or text changes in develop, if present.
+![Reports tab](https://lh4.googleusercontent.com/-glqocKFn6KM/VUTr9uK8UPI/AAAAAAAAAY0/BLBua6uumMQ/w979-h410-no/in_develop_report_tab.png)
 
-From the normal Translations view now you can to see for each file in translation if "Have dev", the "Extras in dev" and the "Text changes" amount, if present.
+The stuff is that one and other tab in translations view, clicking the link, allow you to edit the language file and translate the required one in "Released" or "In develop" from "Strings" tab.
 
-If present, editing the file as always now you can to found, within the 'Strings' tab another tab called 'In dev' where you can to found and translate the news in develop.
+![Edit translation]https://lh3.googleusercontent.com/-me7hQTwbCk8/VUUCE4cN1eI/AAAAAAAAAZg/mGL_mYFvh5c/w947-h467-no/edit_translation.png)
 
-After all translation task in dev is done you can comeback at Package edition and choise the files in dev to include from the list and click on 'Download dev package' to get it.
+After all translation task in develop is done file by file you can comeback at "Package" edition and click on 'Download develop package' to get it.
 
-The feature is not finished at all (new files in dev are not handled yet) and a good amount of details can to be added, but the basic seems that is running.
+And if you wanna get a package with the released one, simply click in "Download package".
+
+The stuff is that the released one allow you create "v2", "v3" etc from the released one and without get the task in develop and the other allow you to have ready a package with all changes done just before next Joomla release.
+
+The feature is not finished at all (new files in develop are not handled yet) and a good amount of details can to be added, but the basic seems that is running.
+
+Enjoy it!
 
