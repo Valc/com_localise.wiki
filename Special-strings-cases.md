@@ -31,4 +31,6 @@ The other one, that i have added and is used within "All features" pack where al
 
 ![configure](https://lh5.googleusercontent.com/--6p1At8dtqk/VUStnSgn4WI/AAAAAAAAAP0/HMOOWGw-h94/w979-h411-no/configuring_special_cases.png)
 
+After you have configured all your special strings or keys cases following the explained format by language tag, you can now go to "Translations" view and tab "Released" to verify that is running correctly:
+
 ![View](https://lh5.googleusercontent.com/bc22rdkOvc_DxBgw1UgPRrIoVcUcSTIRw3QuthR9kuQ=w978-h363-no)
