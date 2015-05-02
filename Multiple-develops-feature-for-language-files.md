@@ -33,7 +33,7 @@ Duplicate the "Master core" to start your own xx-XX package.
 
 After created your copy edit it to configure the stuffs:
 
-![configure first package tab](https://plus.google.com/photos/117888802724098167679/albums/6144270800932510977/6144270804855135458?pid=6144270804855135458&oid=117888802724098167679)
+![configure first package tab](https://lh3.googleusercontent.com/-bBgRFEVl-u8/VUTVvkcxnOI/AAAAAAAAAUE/gHTWqMnABXY/w598-h467-no/Localise%2B-%2BPackage.png)
 
 Create your xx-XX language pack
 This run going to Package edition and as extra configuring your xx-XX language pack, from the new tab
