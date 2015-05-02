@@ -49,7 +49,19 @@ Now is time to go at the "Develop details" tab
 
 ![configure develop details tab](https://lh3.googleusercontent.com/-Ihop26md6mI/VUTctAe_huI/AAAAAAAAAVw/rcOCfu6snFM/w979-h420-no/configure_develop_details.png)
 
-Now comeback to
+Now comeback to "Core package detais" tab
+
+* From the right side, this time choose the "Develop" tab and now that you have the files in develop from Github you can choose from the list the files to include when the "Download develop package" button is pressed.
+
+* The other tab called "Extra files" allow you to add files only present in "Releaded" list to the downloable package in develop (not always there are files to choise there, so few times can to be empty).
+
+* After all this one is done you can click the "Save and close" button and we are ready to know the news in develop.
+
+* Note than get updates from Github have required open and save this view.
+
+* Also note that when "Allow develop" is set to "No" no files to select in "Develop" tab are displayed and no changes in develop on translations view are displayed.
+
+![In develop files tab](https://lh6.googleusercontent.com/-G7wx6uV8im4/VUTfg3wZdWI/AAAAAAAAAXE/489dBvCEn5I/w979-h421-no/in_develop_files_tab.png)
 
 
 
