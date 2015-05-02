@@ -39,6 +39,8 @@ After you have configured all your special strings or keys cases following the e
 
 If all is working fine, only the language files with task really pending to translated will show the pending task to do.
 
+Note that now you have not the 'Complete' check box by file edition or the 'Unchanged' status by key such as with main develop.
+
 Of course, maybe you have required update your list of special cases when new ones are detected.
 
 ## The Spanish [es-ES] list of special cases
