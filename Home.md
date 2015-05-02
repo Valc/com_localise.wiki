@@ -5,7 +5,7 @@ So, this wiki is normally talking about the "All features" trunk than maybe have
 
 **Note** that few of this changes are waiting for to be added or no at the main branch, normally due my changes are waiting from improved code or way to include them, and others are included simply due i wanna do a test leaving this component running close to my customized taste without disturb on the main branch.
 
-**Also note** that "All features" trunk is using a customized update server that is getting the updates from here and not from the main Project.
+**Also note** that "All features" trunk is using a customized update server that is getting the package updates from here and not from the main Project.
 
 So, first of all is suggested install the package on a fresh installation of the last Joomla released to avoid mix stuffs with the main branch.
 
@@ -18,7 +18,7 @@ The untranslatable or protected strings and the keys to keep in target cases:
 
 [Special string cases](https://github.com/Valc/com_localise/wiki/Special-strings-cases)
 
-Do you want to know the text changes or new strings to come in the next Joomla release?
+Do you want to know, be able to translate and download your translation task in develop without mix the stuff with the released one and the text changes or new strings to come in the next Joomla release?
 
 [Multiple develops feature for language files](https://github.com/Valc/com_localise/wiki/Multiple-develops-feature-for-language-files)
 
