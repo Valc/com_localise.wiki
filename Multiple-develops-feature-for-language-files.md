@@ -31,9 +31,27 @@ Duplicate the "Master core" to start your own xx-XX package.
 
 ![duplicate master core](https://lh5.googleusercontent.com/-c5fENgsXBoY/VUTNGsfZKeI/AAAAAAAAARY/KvoWbGPtDLY/w979-h369-no/duplicate_master_core.png)
 
-After created your copy edit it to configure the stuffs:
+After created your copy edit it to configure the stuffs for 'Core package details' tab. This means:
+
+* Configure all the required fields with your package data.
+
+* From right side and tab "Released", choose all the files to include when "Download package" is pressed.
 
 ![configure first package tab](https://lh3.googleusercontent.com/-bBgRFEVl-u8/VUTVvkcxnOI/AAAAAAAAAUE/gHTWqMnABXY/w598-h467-no/Localise%2B-%2BPackage.png)
+
+Now is time to go at the "Develop details" tab
+
+* Ensure that 'Allow develop' option is set to 'Yes'.
+
+* All the other fields are ok by default, but is important read the "Help to configure it" info (click and accordion will display it) to apply customized changes or know how to get Github tokens.
+
+* Press on "Save" button and if all is ok the program will start to get the files in develop from Github at same time that the other fields by tab are saved.
+
+![configure develop details tab](https://lh3.googleusercontent.com/-Ihop26md6mI/VUTctAe_huI/AAAAAAAAAVw/rcOCfu6snFM/w979-h420-no/configure_develop_details.png)
+
+Now comeback to
+
+
 
 Create your xx-XX language pack
 This run going to Package edition and as extra configuring your xx-XX language pack, from the new tab
