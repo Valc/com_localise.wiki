@@ -9,6 +9,10 @@ So, this wiki is normally talking about the "All features" trunk than maybe have
 
 So, first of all is suggested install the package on a fresh installation of the last Joomla released to avoid mix stuffs with the main branch.
 
+### Help with the news
+
+[Special string cases](https://github.com/Valc/com_localise/wiki/Special-strings-cases)
+
 How to get the last package?
 Find it in [Releases](https://github.com/Valc/com_localise/releases)
 
