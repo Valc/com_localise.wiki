@@ -18,3 +18,7 @@ The untranslatable or protected strings and the keys to keep in target cases:
 
 [Special string cases](https://github.com/Valc/com_localise/wiki/Special-strings-cases)
 
+Do you want to know the text changes or new strings to come in the next Joomla release?
+
+[Multiple develops feature for language files](https://github.com/Valc/com_localise/wiki/Multiple-develops-feature-for-language-files)
+
