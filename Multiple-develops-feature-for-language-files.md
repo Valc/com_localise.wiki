@@ -91,7 +91,7 @@ Starting by the "In develop changes report" tab:
 
 The stuff is that one and other tab in translations view, clicking the link, allow you to edit the language file and translate the required one in "Released" or "In develop" from "Strings" tab.
 
-![Edit translation]https://lh3.googleusercontent.com/-me7hQTwbCk8/VUUCE4cN1eI/AAAAAAAAAZg/mGL_mYFvh5c/w947-h467-no/edit_translation.png)
+![Edit translation](https://lh3.googleusercontent.com/-me7hQTwbCk8/VUUCE4cN1eI/AAAAAAAAAZg/mGL_mYFvh5c/w947-h467-no/edit_translation.png)
 
 After all translation task in develop is done file by file you can comeback at "Package" edition and click on 'Download develop package' to get it.
 
