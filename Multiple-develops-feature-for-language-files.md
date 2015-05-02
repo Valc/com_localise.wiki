@@ -19,13 +19,21 @@ As is normal before try it you need:
 
 * A fresh installation of the last Joomla release with com_localise (all features) installed.
 
-* Configure the com_localise "Options" to your customized requeriments.
+* Configure the com_localise "Options" to your customized requirements.
 
 * Your language pack installed (if you do not want to start from scratch).
 
-* Verify from Components >> Localise >> Languages that your admin and site config is right there.
+* Verify from Components >> Localise >> Languages that your admin and site configuration is right there.
 
-Now the steps are equal than always:
+Now the steps are almost equal than always. Going to Components >> Localise >> Packages:
+
+Duplicate the "Master core" to start your own xx-XX package.
+
+![duplicate master core](https://lh5.googleusercontent.com/-c5fENgsXBoY/VUTNGsfZKeI/AAAAAAAAARY/KvoWbGPtDLY/w979-h369-no/duplicate_master_core.png)
+
+After created your copy edit it to configure the stuffs:
+
+![configure first package tab](https://plus.google.com/photos/117888802724098167679/albums/6144270800932510977/6144270804855135458?pid=6144270804855135458&oid=117888802724098167679)
 
 Create your xx-XX language pack
 This run going to Package edition and as extra configuring your xx-XX language pack, from the new tab
