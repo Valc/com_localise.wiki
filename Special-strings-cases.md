@@ -1,10 +1,10 @@
-Few times is not easy know what file is really 100% translated or no due that file to translate maybe have text than means the same in our language, and the way to handle that one by main develop is using the 'Complete' check box by file or the 'Unchanged' state by key: good to have it, but 'Unchanged' means "maybe translated or maybe not translated" and that can create doubt between users translating language files.
+Few times is not easy know what file is really 100% translated or no due that file to translate maybe have text than means the same in our language, and the way to handle that one by official version is using the 'Complete' check box by file or the 'Unchanged' state by key: good to have it, but 'Unchanged' means "maybe translated or maybe not translated" and that can create doubt between users translating language files.
 
 We are talking about almost 300 language files, a lot of strings cases than maybe means the same in both languages and more than that special strings case.
 
 ## How many special cases are determined?
 ### Untranslatable strings
-It is when the text to translate means the same in both languages or is using only untranslatable symbols or the text is a brand or mark.
+It is when the text to translate means the same in both languages or is using only untranslatable symbols, numbers or the text is a brand or mark.
 
 Yes, maybe the user can force the use of a synonymous word, or change the symbol for a compatible text, or add a "TM" brand... but only to get that text as translated.
 
@@ -16,9 +16,9 @@ It is when the text, translatable or not, should be protected against edition. N
 So, by default the text should be protected against users edition.
 
 ### Keys to keep in target
-It is when the our translation have required more strings than in reference language: translating samples title to install from installation language files, extra plural cases, customized CAPTCHA text, and similar cases that are called "Keys to keep as extra".
+It is when our translation have required more strings than in reference language: translating samples data title to install from installation language files, extra plural cases, customized CAPTCHA text, and similar cases that are called "Keys to keep as extra".
 
-Note that these types are different from those that no longer exist between reference languages, also called "Keys to delete"
+Note that these types are different from those that no longer exist between reference languages versions, also called "Keys to delete"
 
 So, it is that keys not present in reference language that are required as extra in our translation.
 
@@ -39,7 +39,7 @@ After you have configured all your special strings or keys cases following the e
 
 If all is working fine, only the language files with task really pending to translated will show the pending task to do.
 
-Note that now you have not the 'Complete' check box by file edition or the 'Unchanged' status by key such as with main develop.
+Note that now you have not the 'Complete' check box by file edition or the 'Unchanged' status by key such as with official version.
 
 Of course, maybe you have required update your list of special cases when new ones are detected.
 
