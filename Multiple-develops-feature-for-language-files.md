@@ -31,7 +31,7 @@ Duplicate the "Master core" to start your own xx-XX package.
 
 ![duplicate master core](https://lh5.googleusercontent.com/-c5fENgsXBoY/VUTNGsfZKeI/AAAAAAAAARY/KvoWbGPtDLY/w979-h369-no/duplicate_master_core.png)
 
-After created your copy, edit it to configure the stuffs for 'Core package details' tab. This means:
+After your copy is created, edit it to configure the stuffs for 'Core package details' tab. This means:
 
 * Configure all the required fields with your package data.
 
@@ -45,7 +45,7 @@ Now is time to go at "Develop details" tab.
 
 * All the other fields are ok by default, but is important read the "Help to configure it" info (click and accordion will display it) to apply customized changes or know how to get Github tokens.
 
-* Press on "Save" button and if all is ok the program will start to get the files in develop from Github at same time that the other fields by tab are saved.
+* Press on "Save" button and if all is ok the program will start getting the files in develop from Github at same time that the other fields by tab are saved.
 
 ![configure develop details tab](https://lh3.googleusercontent.com/-Ihop26md6mI/VUTctAe_huI/AAAAAAAAAVw/rcOCfu6snFM/w979-h420-no/configure_develop_details.png)
 
@@ -69,7 +69,7 @@ If you are hurry for finish the translation of the last Joomla released is sugge
 
 If you are hurry for start the translation of the last changes in develop is suggested choose the "In develop changes report" tab.
 
-Starting by the "Released" tab you can found the same info and list of files to translate than in official version and added by "all features" as new:
+Starting by the "Released" tab you can found the same info and list of files to translate than in official version, and added by "all features" as new:
 
 * The special strings cases amount for released language files.
 
@@ -83,7 +83,7 @@ Starting by the "In develop changes report" tab:
 
 * You only can found the info related with develop changes for the filtered files and for all your packages with "Allow Develop" configured as "Yes".
 
-* A "Revise it" linking to to keys in develop edition of that file directly (Have required edition rights).
+* A "Revise it" linking to the keys in develop edition of that file directly (Have required edition rights).
 
 * Note that if you wanna know all the changes at same time for all the client files is good to set the filter for "Number of items by page" to "All" (default is 20), and revise each client.
 
@@ -97,7 +97,7 @@ After all translation task in develop is done file by file, you can comeback at 
 
 And if you wanna get a package with the released one, simply click in "Download package".
 
-The stuff is that the released pack allow you create "v2", "v3" etc from the released strings and without get the task in develop and the develop package allow you to have ready a package with all changes done just before next Joomla release.
+The stuff is that the released pack allow you create "v2", "v3" etc from the released strings and without get the task in develop, and the develop package allow you to have ready a package with all changes done just before next Joomla release.
 
 The feature is not finished at all (new files in develop are not handled yet) and a good amount of details can to be added, but the basic seems that is running.
 
